@@ -1,7 +1,7 @@
 # RippleAnalyzer
 
 [![tests](https://github.com/radharaghu/RippleAnalyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/radharaghu/RippleAnalyzer/actions/workflows/tests.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 **Detect hippocampal sharp-wave ripples in LFP recordings and see how robust each detection really is.**
