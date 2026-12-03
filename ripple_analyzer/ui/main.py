@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import signal
 import sys
 import tempfile
 import threading
@@ -272,6 +273,7 @@ def main(directory: str | None = None) -> int:
     if directory:
         window.set_directory(directory)
         window.run_analysis()
+    signal.signal(signal.SIGINT, signal.SIG_DFL)
     return app.exec_()
 
 
